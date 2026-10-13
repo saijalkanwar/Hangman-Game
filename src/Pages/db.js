@@ -1,0 +1,21 @@
+export const words = [
+    { wordValue: "Mango", wordHint: "A tropical fruit often found in smoothies" },
+    { wordValue: "Apple", wordHint: "A fruit that's not just tech" },
+    { wordValue: "Dog", wordHint: "Man's best friend, known for barking" },
+    { wordValue: "Computer", wordHint: "A machine with silicon inside, used for work and play" },
+    { wordValue: "Banana", wordHint: "A fruit that curves and turns yellow" },
+    { wordValue: "Guitar", wordHint: "Strings attached to a wooden body, music flows through it" },
+    { wordValue: "Elephant", wordHint: "Largest creature on land, it has a trunk" },
+    { wordValue: "Pineapple", wordHint: "Spiky on the outside, sweet on the inside" },
+    { wordValue: "Mango", wordHint: "A tropical fruit that's orange" },
+    { wordValue: "Shark", wordHint: "A large fish, often feared" },
+    { wordValue: "Table", wordHint: "An item of furniture with a flat surface" },
+    { wordValue: "Water", wordHint: "Essential liquid for life" },
+    { wordValue: "Storm", wordHint: "A weather event with strong winds and rain" },
+    { wordValue: "Grave", wordHint: "A burial place" },
+    { wordValue: "Cherry", wordHint: "A small, red fruit often used in pies" },
+    { wordValue: "Bread", wordHint: "A staple food made from flour" },
+    { wordValue: "Piano", wordHint: "A musical instrument with keys" },
+    { wordValue: "Horse", wordHint: "A domesticated animal often ridden" },
+  ];
+  
